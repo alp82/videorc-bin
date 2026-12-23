@@ -9,8 +9,6 @@ recorder. Maintained by [Alp on AUR](https://aur.archlinux.org/account/Alp).
 
 ## Install
 
-Once published to AUR:
-
 ```sh
 yay -S videorc-bin
 # or: paru -S videorc-bin
